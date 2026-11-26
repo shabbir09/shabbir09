@@ -1,36 +1,47 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img src="./assets/banner-light.svg" alt="Shabbir Ahmed — Founder, Orion AI · AI & IT Consultant · CSE Researcher" width="100%">
+</picture>
 
+I build AI systems that answer, book and sell — practical automation for businesses, shipped and running, not demos.
 
-<h1 align="center">Hi 👋, I'm Shabbir</h1>
-<h3 align="center">A CSE graduate from Bangladesh majored in AI.</h3>
+Founder of **Orion AI**, an AI systems company. AI & IT consultant to **Real Fibre Glass Industries**. Before business, I spent several years teaching at North South University's ECE department (C, data structures, DBMS). CSE graduate, NSU, Cum Laude.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shabbir09&label=Profile%20views&color=0e75b6&style=flat" alt="shabbir09" /> </p>
+### What I'm building
 
-- 👨🏻‍🏫 I’m currently teaching as a Lab Instructor at **North South University**
-- 🔭 I’m currently working on **AI data trainer(Data annotate, response rating,review etc.)**
-- 🔭 I’m currently working on **Flood Mapping using remote sensing**
+| Project | What it is | Status |
+|---|---|---|
+| **HVAC Revenue System** | GoHighLevel system that rescues missed calls with AI text-back + voice, and reactivates dormant customer lists. Built once as a template, deployable per client from a verified snapshot — 12 workflows, Conversation AI + Voice AI front desk. | Live system, client-ready |
+| **Urban Haven Ops** | The operating system behind a short-stay property business: live bookings & revenue dashboard with automatic Airbnb calendar sync, run through a Facebook + WhatsApp front desk. | Live, in daily use |
+| **RFGI Digitisation** | End-to-end audit of an 89-product e-commerce catalogue and checkout for an FRP manufacturer (est. 1994), with a prioritised fix list and inventory-digitisation roadmap. | Consulting, in progress |
+| **[One Source, Four CVs](https://github.com/shabbir09/cv)** | One master `content.yaml` generates two ATS CVs and two designed premium PDFs, rebuilt and republished automatically on every edit. | [Live](https://shabbir09.github.io/cv/) |
+| **[Portfolio](https://github.com/shabbir09/portfolio-site)** | My personal site, generated from a single portfolio source of truth — the same one-source architecture as the CV system. | [Live](https://shabbir09.github.io/portfolio-site/) |
 
-- 🌱 I’m currently learning **Data Science, Deep Learning on Coursera**
+### Stack
 
-- 📫 How to reach me **shabbir.ahmad1994@gmail.com**
+<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,mysql,git,githubactions" alt="Python, JavaScript, TypeScript, C, C++, MySQL, Git, GitHub Actions" />
 
-- ⚡ Fun fact **I'm nerd about films & books.**
+Day to day I also build with GoHighLevel, n8n, and AI agents (Claude, GPT) — systems first, tools second.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/shabbir-ahmed09" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="shabbir-ahmed09" height="30" width="40" /></a>
-<a href="https://kaggle.com/shabbir09" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/kaggle.svg" alt="shabbir09" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/shabbir09" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/hackerrank.svg" alt="shabbir09" height="30" width="40" /></a>
-</p>
+### Research & publications
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/master/icons/mathworks.svg" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+I'm interested in AI — digital and AI ethics, AI research, and applied AI — and in how these ideas play out in real systems and real businesses.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shabbir09&show_icons=true&locale=en&layout=compact" alt="shabbir09" /></p>
+- *Application of Fuzzy Logic on CT-Scan Images of Covid-19 Patients* — Int. Journal of Intelligent Information and Database Systems, 2021 · [DOI 10.1504/IJIIDS.2021.10039512](https://doi.org/10.1504/IJIIDS.2021.10039512)
+- *Smart Travel Bag* — ICRIEECE, 2018
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shabbir09&show_icons=true&locale=en" alt="shabbir09" /></p>
+### Stats
 
+<table>
+  <tr>
+    <td valign="top"><img src="https://github-stats-extended.vercel.app/api?username=shabbir09&show_icons=true&hide_border=true&bg_color=00000000&title_color=E4572E&icon_color=E4572E" alt="Shabbir's GitHub stats" /></td>
+    <td valign="top"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shabbir09&layout=compact&hide_border=true&bg_color=00000000&title_color=E4572E" alt="Top languages" /></td>
+  </tr>
+</table>
 
-<!---
-shabbir09/shabbir09 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Connect
+
+[Portfolio](https://shabbir09.github.io/portfolio-site/) · [CV](https://shabbir09.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/shabbir-ahmed09) · [Email](mailto:shabbir.ahmad1994@gmail.com)
+
+<sub>Profile README generated from the same single-source system as my portfolio — one edit, every surface updated.</sub>

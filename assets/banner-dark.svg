@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340">
+  <rect width="1280" height="340" fill="#0E1218"/>
+  <rect x="0" y="0" width="1280" height="6" fill="#E4572E"/>
+  <g transform="translate(60,68) scale(1.02)">
+  <polygon points="138.0,2.5 64.3,2.5 46.2,75.1 111.7,123.7 114.7,144.5 57.9,165.6 70.1,198.4 153.3,167.5 144.3,104.3 85.8,60.9 91.7,37.5 138.0,37.5" fill="#E4572E"/>
+  <polygon points="138.0,2.5 64.3,2.5 91.7,37.5" fill="#FF7A3D"/>
+  <polygon points="138.0,2.5 91.7,37.5 138.0,37.5" fill="#F06435"/>
+  <polygon points="64.3,2.5 46.2,75.1 85.8,60.9 91.7,37.5" fill="#F06435"/>
+  <polygon points="46.2,75.1 111.7,123.7 144.3,104.3" fill="#E4572E"/>
+  <polygon points="46.2,75.1 144.3,104.3 85.8,60.9" fill="#C7431F"/>
+  <polygon points="111.7,123.7 114.7,144.5 153.3,167.5 144.3,104.3" fill="#F06435"/>
+  <polygon points="114.7,144.5 57.9,165.6 153.3,167.5" fill="#E4572E"/>
+  <polygon points="57.9,165.6 70.1,198.4 153.3,167.5" fill="#C7431F"/>
+</g>
+  <text x="308" y="182" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="66" font-weight="700" fill="#FAF8F3" letter-spacing="1">Shabbir Ahmed</text>
+  <rect x="312" y="206" width="120" height="4" fill="#E4572E"/>
+  <text x="310" y="256" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="27" fill="#B9C0CC">Founder, Orion AI &#183; AI &amp; IT Consultant &#183; CSE Researcher</text>
+</svg>
